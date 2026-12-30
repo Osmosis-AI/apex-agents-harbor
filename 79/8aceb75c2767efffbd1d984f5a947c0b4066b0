@@ -1,0 +1,21 @@
+.github/workflows/mirror-images.yml
+  s_03e3f329e2ef26::t_ff9de989ac9852 27-30
+.github/workflows/validate.yml
+  s_03e3f329e2ef26::t_2b72e3167320b4 9-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "798aceb75c2767efffbd1d984f5a947c0b4066b0",
+  "prompts": {},
+  "sessions": {
+    "s_03e3f329e2ef26": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d38592e0dffeg3VW89h5Bicpol",
+        "model": "gemini-4-carbon"
+      },
+      "human_author": "Jacob Trock <jgh@geocrypt.me>"
+    }
+  }
+}
