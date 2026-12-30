@@ -24,7 +24,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: imjasonh/setup-crane@v0.4
       - name: Log in to ghcr.io
-        run: echo "${{ secrets.GITHUB_TOKEN }}" | crane auth login ghcr.io --username "${{ github.actor }}" --password-stdin
+        env:
+          CRANE_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CRANE_USER: ${{ github.actor }}
+        run: printf '%s\n' "$CRANE_TOKEN" | crane auth login ghcr.io --username "$CRANE_USER" --password-stdin
       - name: Copy images at their original digests
         run: python3 scripts/mirror.py
       - name: Verify anonymous pulls
